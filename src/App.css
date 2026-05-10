@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #16a34a;
+}
+
+/* BASE */
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+/* BACKGROUND */
+.app-bg {
+  @apply min-h-screen flex justify-center items-start p-4 sm:p-6 transition;
+}
+
+/* CARD */
+.card {
+  @apply w-full max-w-md p-5 rounded-2xl shadow-xl border transition;
+}
+
+/* BUTTON */
+.btn {
+  @apply px-3 py-1 rounded-full text-sm border transition duration-200 cursor-pointer;
+}
+
+/* ACTIVE BUTTON */
+.btn-active {
+  @apply text-white;
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
